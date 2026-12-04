@@ -64,7 +64,8 @@
         }
       ],
       "statistic": "300+",
-      "statisticText": "clients served by Citrine under Ivlynn’s leadership."
+      "statisticText": "clients served by Citrine under Ivlynn’s leadership.",
+      "sources": []
     },
     {
       "name": "Redza Arbee",
@@ -97,7 +98,8 @@
         }
       ],
       "statistic": "10,000+",
-      "statisticText": "copies of the Money Wise Tales series distributed to more than 30 primary schools."
+      "statisticText": "copies of the Money Wise Tales series distributed to more than 30 primary schools.",
+      "sources": []
     }
   ],
   "partners": {
@@ -192,13 +194,15 @@
         "title": "CF Insights with Ivlynn",
         "description": "A series for data-led insights and perspectives on issues that matter. The archive can bring episodes, transcripts and supporting links together.",
         "linkLabel": "View Citrine updates",
-        "link": "https://www.linkedin.com/company/citrine-one/"
+        "link": "https://www.linkedin.com/company/citrine-one/",
+        "articles": []
       },
       {
         "category": "RESEARCH & SURVEY",
         "symbol": "R",
         "title": "Evidence before assumption.",
-        "description": "Brand perception research and survey management, with project summaries and methodology notes."
+        "description": "Brand perception research and survey management, with project summaries and methodology notes.",
+        "articles": []
       },
       {
         "category": "ARTICLES & OP-EDS",
@@ -222,7 +226,8 @@
         "category": "MEDIA RELEASES",
         "symbol": "M",
         "title": "A clear record of announcements.",
-        "description": "A home for Citrine announcements, with release details and media contact information."
+        "description": "A home for Citrine announcements, with release details and media contact information.",
+        "articles": []
       }
     ]
   },
@@ -275,7 +280,22 @@
     "titleEmphasis": "events.",
     "description": "Explore upcoming programmes, workshops and community events. Select a marked date to see what’s happening.",
     "emptyMessage": "No upcoming programmes or events have been published yet. Please check back soon.",
-    "events": []
+    "events": [
+      {
+        "title": "Merry Xmas",
+        "date": "2026-12-25",
+        "startTime": "15:00",
+        "endTime": "18:00",
+        "location": "Nu Sentral Worq",
+        "category": "Merry and train",
+        "description": "come and enjoy.\nGift exchange, Lucky draw\n\nHo Ho Ho~~",
+        "speaker": "Everlyn & Josephn",
+        "image": "assets/moneywise-group.jpeg",
+        "imageAlt": "Come have Fun",
+        "link": "NIL",
+        "linkLabel": "NIL"
+      }
+    ]
   },
   "contact": {
     "eyebrow": "Make the next step clear",
