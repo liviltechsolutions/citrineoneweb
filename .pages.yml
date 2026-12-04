@@ -203,10 +203,10 @@ content:
               - { name: description, label: Description, type: text }
               - { name: linkLabel, label: Link label, type: string }
               - { name: link, label: Link URL, type: string }
-  - name: social-enterprise-events
-    label: Social Enterprise and Events
+  - name: social-enterprise
+    label: Social Enterprise
     type: file
-    path: data/social-enterprise-events.json
+    path: data/social-enterprise.json
     format: json
     fields:
       - name: impact
@@ -231,6 +231,12 @@ content:
               - { name: description, label: Description, type: text }
               - { name: linkLabel, label: Link label, type: string }
               - { name: link, label: Link URL, type: string }
+  - name: events-calendar
+    label: Programmes and Events Calendar
+    type: file
+    path: data/events-calendar.json
+    format: json
+    fields:
       - name: calendar
         label: Programmes and events calendar
         type: object

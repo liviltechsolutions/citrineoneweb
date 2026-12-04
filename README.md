@@ -6,14 +6,14 @@ The site is a responsive, single-page frontend published with GitHub Pages. Its 
 
 1. Go to [Pages CMS](https://app.pagescms.org/) and sign in with the GitHub account that owns `liviltechsolutions/citrineoneweb`.
 2. Install/authorize the Pages CMS GitHub App for this repository when prompted.
-3. Choose `citrineoneweb` and select the page you want to edit: **Brand and Homepage**, **About and Leadership**, **Services and C-suite Programmes**, **Insights and Books**, **Social Enterprise and Events**, or **Contact and Privacy**.
+3. Choose `citrineoneweb` and select the page you want to edit: **Brand and Homepage**, **About and Leadership**, **Services and C-suite Programmes**, **Insights and Books**, **Social Enterprise**, **Programmes and Events Calendar**, or **Contact and Privacy**.
 4. Save the changes. Pages CMS commits the content and uploaded images to this GitHub repository. GitHub Pages then republishes the site.
 
 Editors need repository access or must be invited as Pages CMS collaborators. Do not share a personal access token. Image uploads are stored in the repository under `assets/`.
 
 ## What editors can change
 
-Each CMS page edits only its related website sections. The event calendar is in **Social Enterprise and Events**. Updates appear on the frontend after the GitHub Pages deployment completes; the frontend loads all six content files together.
+Each CMS page edits only its related website sections. The event calendar has its own **Programmes and Events Calendar** page. Updates appear on the frontend after the GitHub Pages deployment completes; the frontend loads all seven content files together.
 
 The CMS manages website content and images. Layout, typography, colors, navigation structure and responsive behavior remain in `index.html`, `styles.css` and `cms.js`; design changes are made in code and pushed to GitHub.
 

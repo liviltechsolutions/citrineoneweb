@@ -1,5 +1,5 @@
 (() => {
-  const CONTENT_URLS = ['brand-home.json', 'about-leadership.json', 'services-programmes.json', 'insights-books.json', 'social-enterprise-events.json', 'contact-privacy.json'].map(file => {
+  const CONTENT_URLS = ['brand-home.json', 'about-leadership.json', 'services-programmes.json', 'insights-books.json', 'social-enterprise.json', 'events-calendar.json', 'contact-privacy.json'].map(file => {
     const url = new URL(`https://raw.githubusercontent.com/liviltechsolutions/citrineoneweb/main/data/${file}`);
     url.searchParams.set('v', String(Date.now()));
     return url;

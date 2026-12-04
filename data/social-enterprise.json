@@ -20,28 +20,5 @@
         "link": "#contact"
       }
     ]
-  },
-  "calendar": {
-    "eyebrow": "Coming up at Citrine",
-    "titleLead": "Programmes &",
-    "titleEmphasis": "events.",
-    "description": "Explore upcoming programmes, workshops and community events. Select a marked date to see what’s happening.",
-    "emptyMessage": "No upcoming programmes or events have been published yet. Please check back soon.",
-    "events": [
-      {
-        "title": "Merry Xmas",
-        "date": "2026-12-25",
-        "startTime": "15:00",
-        "endTime": "18:00",
-        "location": "Nu Sentral Worq",
-        "category": "Merry and train",
-        "description": "come and enjoy.\nGift exchange, Lucky draw\n\nHo Ho Ho~~",
-        "speaker": "Everlyn & Josephn",
-        "image": "assets/moneywise-group.jpeg",
-        "imageAlt": "Come have Fun",
-        "link": "NIL",
-        "linkLabel": "NIL"
-      }
-    ]
   }
 }
