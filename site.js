@@ -1,17 +1,8 @@
-﻿const menuButton = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".primary-nav");
-if (menuButton && nav) {
-  menuButton.addEventListener("click", () => {
-    const open = nav.classList.toggle("is-open");
-    menuButton.setAttribute("aria-expanded", String(open));
-    menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
-  });
-  nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-    link.closest(".nav-dropdown")?.removeAttribute("open");
-    nav.classList.remove("is-open");
-    menuButton.setAttribute("aria-expanded", "false");
-    menuButton.setAttribute("aria-label", "Open navigation");
-  }));
+﻿const pagesMenu = document.querySelector(".pages-dropdown");
+if (pagesMenu) {
+  pagesMenu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => pagesMenu.removeAttribute("open")));
+  document.addEventListener("click", event => { if (!pagesMenu.contains(event.target)) pagesMenu.removeAttribute("open"); });
+  document.addEventListener("keydown", event => { if (event.key === "Escape") pagesMenu.removeAttribute("open"); });
 }
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
@@ -31,9 +22,3 @@ if (form) form.addEventListener("submit", event => {
   status.textContent = "Your email app should open with this enquiry. Send the email there to complete your request.";
   window.location.href = "mailto:hello@citrine.com.my?subject=" + subject + "&body=" + body;
 });
-
-const navDropdown = document.querySelector(".nav-dropdown");
-if (navDropdown) {
-  document.addEventListener("click", event => { if (!navDropdown.contains(event.target)) navDropdown.removeAttribute("open"); });
-  document.addEventListener("keydown", event => { if (event.key === "Escape") navDropdown.removeAttribute("open"); });
-}

@@ -641,17 +641,23 @@ figure{margin-left:0;margin-right:0}
 .calendar-modal-copy .text-link{margin-top:7px;color:var(--orange-dark)}
 .calendar-dialog :focus-visible{outline:3px solid #2c5f8a;outline-offset:3px}
 @media(max-width:560px){.events-section .calendar-day,.events-section .calendar-day-spacer{min-height:67px;padding:5px 1px;gap:2px}.events-section .calendar-day-number{width:24px;height:24px;font-size:12px}.events-section .calendar-day-event-title{font-size:8px;line-height:1.05;-webkit-line-clamp:2}.events-section .calendar-day-more{font-size:7px}.calendar-dialog{border-radius:4px 26px 4px 26px}.calendar-dialog-head{padding:19px 18px 14px}.calendar-dialog-events{padding:5px 18px 20px}.calendar-modal-event{grid-template-columns:minmax(0,1fr);gap:12px}.calendar-modal-image img{max-height:240px;aspect-ratio:16/9}}
-/* Header dropdown for Social Enterprise and the Events Calendar */
-.primary-nav>.nav-dropdown{position:relative;align-self:center;color:#494943;font-size:inherit}
-.primary-nav>.nav-dropdown>summary{display:flex;align-items:center;gap:7px;padding:10px 0;list-style:none;cursor:pointer;white-space:nowrap;transition:color .18s ease}
-.primary-nav>.nav-dropdown>summary::-webkit-details-marker{display:none}
-.primary-nav>.nav-dropdown>summary:hover,.primary-nav>.nav-dropdown[open]>summary{color:var(--orange-dark)}
-.nav-dropdown-chevron{display:inline-block;transform:rotate(90deg);color:var(--orange-dark);font-size:16px;line-height:1;transition:transform .18s ease}
-.nav-dropdown[open] .nav-dropdown-chevron{transform:rotate(-90deg)}
-.nav-dropdown-menu{position:absolute;z-index:30;top:calc(100% + 12px);right:0;display:grid;min-width:245px;padding:8px;border:1px solid #e3ded5;border-radius:3px 18px 3px 18px;background:#fffefa;box-shadow:0 14px 34px rgba(34,32,27,.15)}
-.nav-dropdown-menu a{display:block;padding:12px 13px;border-radius:2px 12px 2px 12px;color:#393832;font-size:12px;line-height:1.4;white-space:normal}
-.nav-dropdown-menu a+a{border-top:1px solid #eee9e0}
-.nav-dropdown-menu a:hover,.nav-dropdown-menu a:focus-visible{background:#fbf1ea;color:var(--orange-dark)}
-.nav-dropdown summary:focus-visible,.nav-dropdown-menu a:focus-visible{outline:2px solid var(--orange-dark);outline-offset:3px}
-@media(max-width:1000px){.primary-nav>.nav-dropdown{font-size:10px}}
-@media(max-width:760px){.primary-nav>.nav-dropdown{align-self:stretch;border-bottom:1px solid var(--line);font-size:15px}.primary-nav>.nav-dropdown>summary{justify-content:space-between;padding:13px 3px}.primary-nav>.nav-dropdown[open] .nav-dropdown-menu{position:static;min-width:0;padding:0 0 8px 12px;border:0;border-radius:0;background:transparent;box-shadow:none}.primary-nav>.nav-dropdown .nav-dropdown-menu a{padding:12px;border-radius:0;font-size:14px}.primary-nav>.nav-dropdown .nav-dropdown-menu a+a{border-top:0;border-bottom:1px solid var(--line)}}
+/* Unified page picker beside the logo, with the contact action kept on the right. */
+.header-left{display:flex;align-items:center;gap:clamp(12px,2vw,25px);min-width:0}
+.pages-dropdown{position:relative;align-self:center;color:#393832;font-size:13px;font-weight:600}
+.pages-dropdown>summary{display:flex;align-items:center;gap:8px;padding:11px 12px;border:1px solid #d4d0c6;border-radius:2px 16px 2px 16px;background:#fffefa;list-style:none;cursor:pointer;transition:border-color .18s ease,background .18s ease,color .18s ease}
+.pages-dropdown>summary::-webkit-details-marker{display:none}
+.pages-dropdown>summary:hover,.pages-dropdown[open]>summary{border-color:var(--orange-dark);background:#fff8f3;color:var(--orange-dark)}
+.pages-menu-icon{display:grid;gap:3px;width:16px}
+.pages-menu-icon i{display:block;width:16px;height:2px;border-radius:2px;background:currentColor}
+.pages-menu-icon i:nth-child(2){width:12px}
+.pages-menu-chevron{margin-left:2px;color:var(--orange-dark);font-size:12px;transition:transform .18s ease}
+.pages-dropdown[open] .pages-menu-chevron{transform:rotate(180deg)}
+.pages-dropdown>summary:focus-visible,.pages-dropdown-menu a:focus-visible{outline:2px solid var(--orange-dark);outline-offset:3px}
+.pages-dropdown-menu{position:absolute;z-index:30;top:calc(100% + 10px);left:0;display:grid;width:270px;max-height:min(70vh,520px);overflow:auto;padding:8px;border:1px solid #e3ded5;border-radius:3px 20px 3px 20px;background:#fffefa;box-shadow:0 16px 36px rgba(34,32,27,.16)}
+.pages-dropdown-menu a{display:block;padding:12px 13px;border-radius:2px 12px 2px 12px;color:#393832;font-size:13px;line-height:1.4}
+.pages-dropdown-menu a+a{border-top:1px solid #eee9e0}
+.pages-dropdown-menu a:hover,.pages-dropdown-menu a:focus-visible{background:#fbf1ea;color:var(--orange-dark)}
+@media(max-width:760px){.header-left{gap:9px}.pages-dropdown{font-size:12px}.pages-dropdown>summary{gap:6px;padding:10px 9px}.pages-dropdown-menu{position:fixed;top:78px;left:12px;width:min(310px,calc(100vw - 24px));max-height:calc(100dvh - 96px)}}
+@media(max-width:420px){.site-header{padding-right:4%;padding-left:4%}.brand{width:118px;height:47px}.header-left{gap:7px}.pages-dropdown>summary{gap:5px;padding:9px 7px;font-size:11px}.nav-cta{padding:9px 9px;font-size:11px}.nav-cta span{margin-left:4px}}
+
+@media(max-width:380px){.brand{width:100px}.header-left{gap:5px}.pages-dropdown>summary{gap:4px;padding:8px 6px;font-size:10px}.nav-cta{padding:8px 7px;font-size:10px}.nav-cta span{margin-left:3px}}
