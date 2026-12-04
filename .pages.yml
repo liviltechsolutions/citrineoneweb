@@ -207,6 +207,33 @@ content:
               - { name: description, label: Description, type: text }
               - { name: linkLabel, label: Link label, type: string }
               - { name: link, label: Link URL, type: string }
+      - name: calendar
+        label: Programmes and events calendar
+        type: object
+        fields:
+          - { name: eyebrow, label: Small heading, type: string }
+          - { name: titleLead, label: Heading before emphasis, type: string }
+          - { name: titleEmphasis, label: Emphasised heading, type: string }
+          - { name: description, label: Introduction, type: text }
+          - { name: emptyMessage, label: No events message, type: string }
+          - name: events
+            label: Events
+            type: object
+            list:
+              min: 0
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - { name: title, label: Event title, type: string }
+              - { name: date, label: Date (YYYY-MM-DD), type: string }
+              - { name: startTime, label: Start time, type: string }
+              - { name: endTime, label: End time, type: string }
+              - { name: location, label: Location, type: string }
+              - { name: category, label: Programme or event type, type: string }
+              - { name: description, label: Event details, type: text }
+              - { name: link, label: Details URL, type: string }
+              - { name: linkLabel, label: Details link text, type: string }
       - name: contact
         label: Contact and privacy
         type: object

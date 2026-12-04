@@ -160,6 +160,18 @@
         if (cards) cards.innerHTML = (section.items || []).map(item => `<article><span>${escape(item.category)}</span><h3>${escape(item.title)}</h3><p>${escape(item.description)}</p><a href="${escape(safeUrl(item.link))}">${escape(item.linkLabel)} <b>↗</b></a></article>`).join('');
       }
     }
+    if (data.calendar) {
+      const calendar = data.calendar;
+      const heading = document.querySelector('#events-title');
+      if (heading && calendar.titleLead) setHeading(heading, calendar.titleLead, calendar.titleEmphasis || 'events.');
+      const eyebrow = document.querySelector('#events-eyebrow');
+      if (eyebrow && calendar.eyebrow) eyebrow.textContent = calendar.eyebrow;
+      const description = document.querySelector('#events-description');
+      if (description && calendar.description) description.textContent = calendar.description;
+      window.__citrineCalendarData = calendar;
+      window.dispatchEvent(new CustomEvent('citrine:calendar-data', { detail: calendar }));
+      window.citrineCalendar?.setData(calendar);
+    }
     if (data.contact) {
       const contact = data.contact;
       setHeading(document.querySelector('#contact-title'), contact.titleLead, contact.titleEmphasis);

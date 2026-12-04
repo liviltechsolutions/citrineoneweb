@@ -269,6 +269,14 @@
       }
     ]
   },
+  "calendar": {
+    "eyebrow": "Coming up at Citrine",
+    "titleLead": "Programmes &",
+    "titleEmphasis": "events.",
+    "description": "Explore upcoming programmes, workshops and community events. Select a marked date to see what’s happening.",
+    "emptyMessage": "No upcoming programmes or events have been published yet. Please check back soon.",
+    "events": []
+  },
   "contact": {
     "eyebrow": "Make the next step clear",
     "titleLead": "Let’s talk about",
