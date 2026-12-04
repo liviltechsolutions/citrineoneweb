@@ -7,6 +7,7 @@ if (menuButton && nav) {
     menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
   });
   nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+    link.closest(".nav-dropdown")?.removeAttribute("open");
     nav.classList.remove("is-open");
     menuButton.setAttribute("aria-expanded", "false");
     menuButton.setAttribute("aria-label", "Open navigation");
@@ -30,3 +31,9 @@ if (form) form.addEventListener("submit", event => {
   status.textContent = "Your email app should open with this enquiry. Send the email there to complete your request.";
   window.location.href = "mailto:hello@citrine.com.my?subject=" + subject + "&body=" + body;
 });
+
+const navDropdown = document.querySelector(".nav-dropdown");
+if (navDropdown) {
+  document.addEventListener("click", event => { if (!navDropdown.contains(event.target)) navDropdown.removeAttribute("open"); });
+  document.addEventListener("keydown", event => { if (event.key === "Escape") navDropdown.removeAttribute("open"); });
+}
