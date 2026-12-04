@@ -1,0 +1,47 @@
+{
+  "impact": {
+    "eyebrow": "Learning that reaches beyond the boardroom",
+    "titleLead": "Stories can open",
+    "titleEmphasis": "new possibilities.",
+    "intro": "A distinct social enterprise area, connected to the Citrine story and designed for sponsors, collaborators and community partners.",
+    "items": [
+      {
+        "category": "01 / FINANCIAL LITERACY",
+        "title": "Nimbus Presents: Money Wise Tales",
+        "description": "A financial literacy learning experience for children.",
+        "linkLabel": "Discuss partnership",
+        "link": "#contact"
+      },
+      {
+        "category": "02 / ENTREPRENEURSHIP",
+        "title": "Entrepreneurship Reality Check",
+        "description": "A social enterprise initiative that supports entrepreneurship learning.",
+        "linkLabel": "Explore collaboration",
+        "link": "#contact"
+      }
+    ]
+  },
+  "calendar": {
+    "eyebrow": "Coming up at Citrine",
+    "titleLead": "Programmes &",
+    "titleEmphasis": "events.",
+    "description": "Explore upcoming programmes, workshops and community events. Select a marked date to see what’s happening.",
+    "emptyMessage": "No upcoming programmes or events have been published yet. Please check back soon.",
+    "events": [
+      {
+        "title": "Merry Xmas",
+        "date": "2026-12-25",
+        "startTime": "15:00",
+        "endTime": "18:00",
+        "location": "Nu Sentral Worq",
+        "category": "Merry and train",
+        "description": "come and enjoy.\nGift exchange, Lucky draw\n\nHo Ho Ho~~",
+        "speaker": "Everlyn & Josephn",
+        "image": "assets/moneywise-group.jpeg",
+        "imageAlt": "Come have Fun",
+        "link": "NIL",
+        "linkLabel": "NIL"
+      }
+    ]
+  }
+}

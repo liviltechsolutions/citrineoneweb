@@ -6,10 +6,10 @@ media:
   rename: safe
 
 content:
-  - name: homepage
-    label: Citrine One homepage
+  - name: brand-home
+    label: Brand and Homepage
     type: file
-    path: data/homepage.json
+    path: data/brand-home.json
     format: json
     fields:
       - name: brand
@@ -37,6 +37,12 @@ content:
           - { name: photoCreditUrl, label: Photo credit link, type: string }
           - { name: established, label: Established line, type: string }
           - { name: locations, label: Locations line, type: string }
+  - name: about-leadership
+    label: About and Leadership
+    type: file
+    path: data/about-leadership.json
+    format: json
+    fields:
       - name: about
         label: About Citrine
         type: object
@@ -90,6 +96,12 @@ content:
         fields:
           - { name: label, label: Collaborator heading, type: string }
           - { name: names, label: Collaborator names, type: string, list: true }
+  - name: services-programmes
+    label: Services and C-suite Programmes
+    type: file
+    path: data/services-programmes.json
+    format: json
+    fields:
       - name: services
         label: Services
         type: object
@@ -133,6 +145,12 @@ content:
             fields:
               - { name: title, label: Programme title, type: string }
               - { name: description, label: Description, type: text }
+  - name: insights-books
+    label: Insights and Books
+    type: file
+    path: data/insights-books.json
+    format: json
+    fields:
       - name: insights
         label: Insights and research
         type: object
@@ -185,6 +203,12 @@ content:
               - { name: description, label: Description, type: text }
               - { name: linkLabel, label: Link label, type: string }
               - { name: link, label: Link URL, type: string }
+  - name: social-enterprise-events
+    label: Social Enterprise and Events
+    type: file
+    path: data/social-enterprise-events.json
+    format: json
+    fields:
       - name: impact
         label: Social enterprise
         type: object
@@ -254,6 +278,12 @@ content:
               - { name: imageAlt, label: Event image description, type: string }
               - { name: link, label: Details URL, type: string }
               - { name: linkLabel, label: Details link text, type: string }
+  - name: contact-privacy
+    label: Contact and Privacy
+    type: file
+    path: data/contact-privacy.json
+    format: json
+    fields:
       - name: contact
         label: Contact and privacy
         type: object
@@ -274,5 +304,5 @@ settings:
   commit:
     identity: app
     templates:
-      update: "content: update Citrine homepage"
-      create: "content: add Citrine content"
+      update: "content: update Citrine website sections"
+      create: "content: add Citrine website content"

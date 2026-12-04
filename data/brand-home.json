@@ -1,0 +1,23 @@
+{
+  "brand": {
+    "logo": "assets/citrine-instagram-profile.jpg",
+    "logoAlt": "Citrine One logo",
+    "tagline": "Shaping Stories. Inspiring Results."
+  },
+  "hero": {
+    "eyebrow": "Strategic communications · Malaysia",
+    "titleLead": "Clarity for the",
+    "titleMiddle": "moments ",
+    "titleEmphasis": "that matter.",
+    "lede": "Citrine helps organisations shape their stories, earn trust and respond with confidence when the conversation matters most.",
+    "primaryLabel": "Explore our expertise",
+    "secondaryLabel": "Start a conversation",
+    "photo": "assets/citrine-instagram-story.jpg",
+    "photoAlt": "Citrine team at a team-building event in 2022",
+    "photoCaption": "People behind the perspective",
+    "photoCredit": "Citrine One Instagram · 2022",
+    "photoCreditUrl": "https://myweekendplan.asia/top-best-pr-agencies-in-malaysia/",
+    "established": "Established 2001",
+    "locations": "Kuala Lumpur · Penang · Regional network"
+  }
+}

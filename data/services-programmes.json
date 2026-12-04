@@ -1,0 +1,71 @@
+{
+  "services": {
+    "eyebrow": "Practical counsel, integrated thinking",
+    "titleLead": "Communications built",
+    "titleMiddle": "around ",
+    "titleEmphasis": "your reality.",
+    "intro": "Clear pathways from reputation challenges to long-term capability. Explore the service, programme and research routes that fit your needs.",
+    "items": [
+      {
+        "category": "01 / COUNSEL",
+        "title": "Strategic corporate communications",
+        "description": "Communications planning, positioning and practical counsel for corporate priorities.",
+        "linkLabel": "Explore programmes",
+        "link": "#programmes",
+        "accent": false
+      },
+      {
+        "category": "02 / READINESS",
+        "title": "Crisis communications",
+        "description": "Preparedness, issue response and reputation support for high-pressure moments.",
+        "linkLabel": "Build readiness",
+        "link": "#programmes",
+        "accent": true
+      },
+      {
+        "category": "03 / RELATIONSHIPS",
+        "title": "Stakeholder management",
+        "description": "Thoughtful engagement with the people and communities who shape outcomes.",
+        "linkLabel": "See related programmes",
+        "link": "#programmes",
+        "accent": false
+      },
+      {
+        "category": "04 / EVIDENCE",
+        "title": "Brand perception research",
+        "description": "Research and survey management to understand perceptions and inform decisions.",
+        "linkLabel": "Explore research",
+        "link": "#research",
+        "accent": true
+      }
+    ]
+  },
+  "programmes": {
+    "eyebrow": "Leadership, readiness & reputation",
+    "titleLead": "Prepare leaders to",
+    "titleEmphasis": "move with confidence.",
+    "intro": "A focused programme range for senior leaders and the teams who advise them.",
+    "items": [
+      {
+        "title": "Crisis communications strategy & simulation",
+        "description": "Plan response roles and practise decision-making through realistic crisis scenarios."
+      },
+      {
+        "title": "Stakeholder management",
+        "description": "Map key audiences and build thoughtful approaches to listening, engagement and communication."
+      },
+      {
+        "title": "Conflict management",
+        "description": "Explore ways to navigate difficult conversations, resolve tensions and find practical paths forward."
+      },
+      {
+        "title": "Reputation management",
+        "description": "Understand reputational risks and align communications to build trust over time."
+      },
+      {
+        "title": "Economic crime management",
+        "description": "Build awareness of economic crime risks and consider responsible response approaches."
+      }
+    ]
+  }
+}

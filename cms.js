@@ -1,6 +1,9 @@
 (() => {
-  const CONTENT_URL = new URL('https://raw.githubusercontent.com/liviltechsolutions/citrineoneweb/main/data/homepage.json');
-  CONTENT_URL.searchParams.set('v', String(Date.now()));
+  const CONTENT_URLS = ['brand-home.json', 'about-leadership.json', 'services-programmes.json', 'insights-books.json', 'social-enterprise-events.json', 'contact-privacy.json'].map(file => {
+    const url = new URL(`https://raw.githubusercontent.com/liviltechsolutions/citrineoneweb/main/data/${file}`);
+    url.searchParams.set('v', String(Date.now()));
+    return url;
+  });
   const REPOSITORY_RAW = 'https://raw.githubusercontent.com/liviltechsolutions/citrineoneweb/main/';
   const text = (selector, value, root = document) => {
     const node = root.querySelector(selector);
@@ -198,8 +201,8 @@
     }
   };
 
-  fetch(CONTENT_URL, { cache: 'no-store' })
-    .then(response => response.ok ? response.json() : Promise.reject(new Error('Content file unavailable')))
+  Promise.all(CONTENT_URLS.map(url => fetch(url, { cache: 'no-store' }).then(response => response.ok ? response.json() : Promise.reject(new Error('Content file unavailable')))))
+    .then(sections => Object.assign({}, ...sections))
     .then(apply)
     .catch(() => { /* Keep the embedded Citrine page content if the JSON cannot be loaded. */ });
 })();

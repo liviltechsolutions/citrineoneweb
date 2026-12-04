@@ -1,0 +1,95 @@
+{
+  "about": {
+    "eyebrow": "Communications with perspective",
+    "titleLead": "Built on media insight.",
+    "titleEmphasis": "Ready for what’s next.",
+    "paragraphs": [
+      "Founded in 2001, Citrine One Malaysia is a strategic communications and crisis communications consultancy serving corporate organisations, government and SMEs. Its work brings together experienced communications counsel, stakeholder understanding and a journalist’s view of how stories travel.",
+      "With operations in Kuala Lumpur and Penang and a regional network, Citrine works across reputation, leadership, research and social impact."
+    ],
+    "linkLabel": "Meet the leadership & network",
+    "peopleEyebrow": "People & collaborators",
+    "peopleTitle": "Experience across the conversation."
+  },
+  "people": [
+    {
+      "name": "Ivlynn Yap",
+      "role": "Founder & Group Executive Chairman",
+      "shortRole": "Founder & Executive Chairman",
+      "portrait": "assets/ivlynn.jpeg",
+      "portraitAlt": "Ivlynn Yap, Group Executive Chairman of Citrine",
+      "photoCredit": "MARKETECH APAC, 2024",
+      "photoCreditUrl": "https://marketech-apac.com/citrine-welcomes-back-founder-ivlynn-yap-cheng-theng-as-new-group-executive-chairman/",
+      "biography": [
+        "Ivlynn brings more than 30 years of experience across journalism, regional marketing communications, public relations, stakeholder engagement and crisis communications. She founded Citrine One and returned to lead the group in 2024.",
+        "Her career has included reporting and editorial roles at The Star, Asia Computer Weekly and Asia Pacific Telecommunications; regional marketing communications at AMD; editorial, production and business development at CNET; and communications leadership at Perbadanan Insurans Deposit Malaysia (PIDM)."
+      ],
+      "career": [
+        {
+          "heading": "Journalism & editorial",
+          "detail": "The Star · Asia Computer Weekly · Asia Pacific Telecommunications"
+        },
+        {
+          "heading": "Regional technology communications",
+          "detail": "Advanced Micro Devices (AMD) · CNET"
+        },
+        {
+          "heading": "Founder & communications adviser",
+          "detail": "Founded Citrine One; strategic and crisis communications"
+        },
+        {
+          "heading": "Public sector communications leadership",
+          "detail": "PIDM · communications and crisis preparedness, 2021–2024"
+        }
+      ],
+      "statistic": "300+",
+      "statisticText": "clients served by Citrine under Ivlynn’s leadership.",
+      "sources": []
+    },
+    {
+      "name": "Redza Arbee",
+      "role": "Founder & Executive Director, Social Enterprise Initiative",
+      "shortRole": "Founder & Executive Director, Social Enterprise Initiative",
+      "portrait": "assets/redza-arbee-profile.webp",
+      "portraitAlt": "Redza Arbee signing copies of The Digital Transformation of Money",
+      "photoCredit": "Terence Toh / Free Malaysia Today, 2024",
+      "photoCreditUrl": "https://www.freemalaysiatoday.com/category/leisure/2024/05/12/learn-to-accept-digital-currencies-as-a-viable-alternative-says-author",
+      "biography": [
+        "Redza is a digital transformation professional and author with more than 17 years of experience across finance, technology and the public sector. His work has included digital adoption, technology strategy and digitalisation initiatives.",
+        "His career includes digital adoption and cloud initiatives at Khazanah Nasional, partnership groundwork for the United Nations Technology Innovation Lab in Malaysia (UNTIL), and policy and industry development work at Malaysia’s Multimedia Development Corporation (MDEC)."
+      ],
+      "career": [
+        {
+          "heading": "Digital transformation & adoption",
+          "detail": "Khazanah Nasional · digital adoption framework and cloud solutions initiatives"
+        },
+        {
+          "heading": "Technology for development",
+          "detail": "United Nations Technology Innovation Lab (UNTIL) · partnership groundwork in Malaysia"
+        },
+        {
+          "heading": "National digital industry development",
+          "detail": "Multimedia Development Corporation (MDEC) · policy, strategy and initiatives"
+        },
+        {
+          "heading": "Author & financial literacy advocate",
+          "detail": "The Digital Transformation of Money · Nimbus Presents: Money Wise Tales five-book series"
+        }
+      ],
+      "statistic": "10,000+",
+      "statisticText": "copies of the Money Wise Tales series distributed to more than 30 primary schools.",
+      "sources": []
+    }
+  ],
+  "partners": {
+    "label": "Collaborators",
+    "names": [
+      "Central Force Insight",
+      "Beyond Insights",
+      "ABSS (Financio)",
+      "Perdana Leadership Foundation",
+      "Wong Jin Nee & Teo Advocates & Solicitors",
+      "Abra Consulting"
+    ]
+  }
+}
