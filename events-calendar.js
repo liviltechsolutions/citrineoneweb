@@ -29,8 +29,10 @@
     return String(value || '').replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
   }
   function safeLink(value) {
+    const raw = String(value || '').trim();
+    if (!raw || /^(nil|none|n\/a)$/i.test(raw)) return '';
     try {
-      const url = new URL(value, window.location.href);
+      const url = new URL(raw, window.location.href);
       return ['https:', 'http:'].includes(url.protocol) ? url.href : '';
     } catch { return ''; }
   }
