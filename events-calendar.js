@@ -31,6 +31,11 @@
       return ['https:', 'http:'].includes(url.protocol) ? url.href : '';
     } catch { return ''; }
   }
+  function imageUrl(value) {
+    if (!value) return '';
+    if (typeof window.citrineImageUrl === 'function') return window.citrineImageUrl(value);
+    return safeLink(value);
+  }
   function eventsOn(dateKey) {
     return events.filter(event => event.date === dateKey);
   }
@@ -49,12 +54,16 @@
       button.type = 'button';
       button.className = 'calendar-event';
       button.setAttribute('aria-expanded', 'false');
-      const time = [event.startTime, event.endTime ? `– ${event.endTime}` : ''].filter(Boolean).join(' ');
-      button.innerHTML = `<span class="calendar-event-date">${escapeHtml(event.category || 'PROGRAMME')}</span><strong>${escapeHtml(event.title || 'Untitled event')}</strong><span class="calendar-event-meta">${escapeHtml(time)}${time && event.location ? ' · ' : ''}${escapeHtml(event.location || '')}</span>`;
+      const time = [event.startTime, event.endTime ? `- ${event.endTime}` : ''].filter(Boolean).join(' ');
+      button.innerHTML = `<span class="calendar-event-date">${escapeHtml(event.category || 'PROGRAMME')}</span><strong>${escapeHtml(event.title || 'Untitled event')}</strong><span class="calendar-event-meta">${escapeHtml(time)}${time && event.location ? ' | ' : ''}${escapeHtml(event.location || '')}</span>`;
       const details = document.createElement('div');
       details.className = 'calendar-event-details';
       details.hidden = true;
-      details.innerHTML = `<p>${escapeHtml(event.description || '')}</p>${safeLink(event.link) ? `<a class="text-link" href="${escapeHtml(safeLink(event.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.linkLabel || 'More details')} <span aria-hidden="true">↗</span></a>` : ''}`;
+      const image = imageUrl(event.image);
+      const speaker = event.speaker ? `<p class="calendar-event-speaker"><strong>Speaker</strong> ${escapeHtml(event.speaker)}</p>` : '';
+      const description = event.description ? `<p>${escapeHtml(event.description)}</p>` : '';
+      const link = safeLink(event.link);
+      details.innerHTML = `${image ? `<figure class="calendar-event-image"><img src="${escapeHtml(image)}" alt="${escapeHtml(event.imageAlt || event.title || 'Event photo')}" loading="lazy"></figure>` : ''}${speaker}${description}${link ? `<a class="text-link" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.linkLabel || 'More details')} <span aria-hidden="true">&rarr;</span></a>` : ''}`;
       button.addEventListener('click', () => {
         const opening = details.hidden;
         eventsRegion.querySelectorAll('.calendar-event-details').forEach(panel => { panel.hidden = true; });

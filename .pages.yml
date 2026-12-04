@@ -225,13 +225,33 @@ content:
                 collapsed: true
                 summary: "{title}"
             fields:
-              - { name: title, label: Event title, type: string }
-              - { name: date, label: Date (YYYY-MM-DD), type: string }
-              - { name: startTime, label: Start time, type: string }
-              - { name: endTime, label: End time, type: string }
-              - { name: location, label: Location, type: string }
+              - { name: title, label: Event name, type: string }
+              - name: date
+                label: Event date
+                type: date
+                default: ""
+                options:
+                  format: yyyy-MM-dd
+              - name: startTime
+                label: Start time
+                type: date
+                default: ""
+                options:
+                  time: true
+                  format: HH:mm
+              - name: endTime
+                label: End time
+                type: date
+                default: ""
+                options:
+                  time: true
+                  format: HH:mm
+              - { name: location, label: Venue, type: string }
               - { name: category, label: Programme or event type, type: string }
               - { name: description, label: Event details, type: text }
+              - { name: speaker, label: Speaker(s), type: text }
+              - { name: image, label: Event image, type: image }
+              - { name: imageAlt, label: Event image description, type: string }
               - { name: link, label: Details URL, type: string }
               - { name: linkLabel, label: Details link text, type: string }
       - name: contact

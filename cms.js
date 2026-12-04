@@ -21,6 +21,7 @@
     if (path.startsWith('assets/')) return `${REPOSITORY_RAW}${path}?v=${Date.now()}`;
     return safeUrl(value, '');
   };
+  window.citrineImageUrl = imageUrl;
   const setImage = (img, src, alt) => {
     if (!img || !src) return;
     img.src = imageUrl(src);
