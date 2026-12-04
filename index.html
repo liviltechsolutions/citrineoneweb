@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=citrine-events-calendar-2">
+  <link rel="stylesheet" href="styles.css?v=citrine-events-calendar-3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -117,6 +117,10 @@
           <div class="calendar-grid" data-calendar-grid role="group" aria-label="Calendar dates"></div>
           <div class="calendar-selection" data-calendar-selection aria-live="polite"><p class="calendar-empty" data-calendar-empty>No upcoming programmes or events have been published yet. Please check back soon.</p><div class="calendar-event-list" data-calendar-events></div></div>
         </div>
+        <dialog class="calendar-dialog" data-calendar-dialog aria-labelledby="calendar-dialog-title">
+          <div class="calendar-dialog-head"><div><p class="content-type">EVENT DETAILS</p><h2 id="calendar-dialog-title" data-dialog-date></h2></div><button type="button" class="calendar-dialog-close" data-dialog-close aria-label="Close event details">&times;</button></div>
+          <div class="calendar-dialog-events" data-dialog-events></div>
+        </dialog>
       </div>
     </section>
     <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="contact-left"><p class="eyebrow">Make the next step clear</p><h2 id="contact-title">Let&rsquo;s talk about<br><em>what matters.</em></h2><p>For strategic communications, crisis support, leadership programmes or social enterprise enquiries, reach Citrine directly.</p><div class="contact-details"><a class="contact-action" href="mailto:hello@citrine.com.my"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span class="contact-value">hello@citrine.com.my</span></a><a class="contact-action contact-whatsapp" href="https://wa.me/60164093899" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/><path d="M9 8.5c.5 2.7 2 4.2 4.7 5l1-1.1 2 .9c-.2 1.2-1.1 2-2.4 2-3.8-.4-7.2-3.8-7.5-7.5 0-1.3.8-2.2 2-2.4l.9 2L9 8.5Z"/></svg><span class="contact-value">WhatsApp +60 16 409 3899</span></a><a class="button button-facebook contact-action" href="https://www.facebook.com/Citrineone" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.6v2h-2.9v3.2h2.9V21h3.7Z"/></svg><span class="contact-value">Follow Citrine on Facebook</span></a></div></div>
@@ -128,7 +132,7 @@
   <script src="site.js"></script>
   <script src="media-gallery.js?v=1"></script>
   <script src="cms.js?v=events-calendar-1"></script>
-  <script src="events-calendar.js?v=2"></script>
+  <script src="events-calendar.js?v=3"></script>
   <script src="count-up.js?v=1"></script>
   <script src="scroll-focus.js?v=2"></script>
 </body>

@@ -609,3 +609,35 @@ figure{margin-left:0;margin-right:0}
 .events-section .calendar-event-image img{display:block;width:100%;max-height:320px;aspect-ratio:16/8;object-fit:cover}
 .events-section .calendar-event-speaker{padding-left:14px;border-left:2px solid var(--orange);color:var(--ink)}
 .events-section .calendar-event-speaker strong{margin-right:5px;color:var(--orange-dark);font-size:12px}
+.events-section .calendar-grid{row-gap:7px}
+.events-section .calendar-day,.events-section .calendar-day-spacer{width:100%;height:auto;min-width:0;min-height:82px;border-radius:9px}
+.events-section .calendar-day{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;padding:6px 3px;background:transparent}
+.events-section .calendar-day:hover{background:#fbf2ea;transform:none}
+.events-section .calendar-day.has-event{background:#fff8f2}
+.events-section .calendar-day.is-selected{background:#f8e4d8;color:var(--ink);box-shadow:inset 0 0 0 1px #d9784d}
+.events-section .calendar-day-number{display:grid;place-items:center;flex:none;width:27px;height:27px;border-radius:50%;font-size:13px}
+.events-section .calendar-day.is-today .calendar-day-number{box-shadow:inset 0 0 0 1px #d9a386}
+.events-section .calendar-day.is-selected .calendar-day-number{background:var(--orange-dark);color:#fff;box-shadow:none}
+.events-section .calendar-day.has-event::after{display:none}
+.events-section .calendar-day-event-title,.events-section .calendar-day-more{display:-webkit-box;width:100%;overflow:hidden;color:var(--orange-dark);font-size:9px;font-weight:700;line-height:1.15;text-align:center;overflow-wrap:anywhere;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.events-section .calendar-day-more{color:#6f675f;font-size:8px}
+.calendar-dialog{position:fixed;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(700px,calc(100vw - 30px));max-width:none;max-height:min(88dvh,850px);margin:0;padding:0;overflow:auto;border:1px solid #ded9cf;border-radius:6px 38px 6px 38px;background:#fffefa;color:var(--ink);box-shadow:0 24px 90px rgba(27,25,21,.24)}
+.calendar-dialog::backdrop{background:rgba(26,27,24,.62);backdrop-filter:blur(3px)}
+.calendar-dialog-head{position:sticky;top:0;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:24px 28px 18px;border-bottom:1px solid #e9e4da;background:#fffefa}
+.calendar-dialog-head .content-type{margin:0 0 5px;color:var(--orange-dark)}
+.calendar-dialog-head h2{margin:0;font:500 clamp(25px,4vw,36px)/1.15 var(--serif)}
+.calendar-dialog-close{display:grid;place-items:center;flex:none;width:42px;height:42px;border:1px solid #ded9cf;border-radius:50%;background:#fff;color:var(--ink);font-size:28px;line-height:1;cursor:pointer}
+.calendar-dialog-close:hover{border-color:var(--orange-dark);color:var(--orange-dark)}
+.calendar-dialog-events{padding:10px 28px 28px}
+.calendar-modal-event{display:grid;grid-template-columns:minmax(150px,.72fr) minmax(0,1fr);gap:22px;padding:18px 0;border-bottom:1px solid #e9e4da}
+.calendar-modal-event:last-child{border-bottom:0}
+.calendar-modal-image{align-self:start;margin:0;overflow:hidden;border-radius:4px 28px 4px 28px;background:#f1ede5}
+.calendar-modal-image img{display:block;width:100%;max-height:300px;aspect-ratio:4/3;object-fit:cover}
+.calendar-modal-copy h3{margin:7px 0 12px;font:500 clamp(22px,3vw,29px)/1.2 var(--serif)}
+.calendar-modal-copy .calendar-event-date{display:block}
+.calendar-modal-meta{margin:7px 0;color:#5e5a53;font-size:14px;line-height:1.6}
+.calendar-modal-meta strong{display:inline-block;min-width:65px;color:var(--orange-dark);font-size:12px}
+.calendar-modal-description{margin:15px 0;color:#53514b;font-size:14px;line-height:1.75}
+.calendar-modal-copy .text-link{margin-top:7px;color:var(--orange-dark)}
+.calendar-dialog :focus-visible{outline:3px solid #2c5f8a;outline-offset:3px}
+@media(max-width:560px){.events-section .calendar-day,.events-section .calendar-day-spacer{min-height:67px;padding:5px 1px;gap:2px}.events-section .calendar-day-number{width:24px;height:24px;font-size:12px}.events-section .calendar-day-event-title{font-size:8px;line-height:1.05;-webkit-line-clamp:2}.events-section .calendar-day-more{font-size:7px}.calendar-dialog{border-radius:4px 26px 4px 26px}.calendar-dialog-head{padding:19px 18px 14px}.calendar-dialog-events{padding:5px 18px 20px}.calendar-modal-event{grid-template-columns:minmax(0,1fr);gap:12px}.calendar-modal-image img{max-height:240px;aspect-ratio:16/9}}
